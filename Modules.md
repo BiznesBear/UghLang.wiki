@@ -24,5 +24,10 @@ public static class CustomModule
     public static void MyFun() => Console.WriteLine("Hello, world!");
 }
 ```
-
+## Implementing in script
+```ugh
+module "CustomModule" as custom from "pathToYourDll";
+MyFun();
+print MyConst;
+```
 
