@@ -1,5 +1,4 @@
-Welcome to the UghLang wiki! Ugh is interpreted language 
-
+Welcome to the UghLang wiki! Ugh is interpreted language created fully in C# for educational purpose.
 
 # Running script
 ```
@@ -14,8 +13,7 @@ ughlang master.ugh
 - `--noload` (prevents AST from being loaded and executed)
 
 ## How brackets work in UghLang
-Brackets creates new expression which returns somthing (0 by defalut).
-
+Brackets creates new expression which returns somthing (0 by defalut). This can change in the future.
 Don't do:
 ```ugh
 print "Hello " + "world!" # This won't work, because ugh (currently) doesn't know that there's a calculation #
