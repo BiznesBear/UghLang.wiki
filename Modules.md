@@ -9,7 +9,7 @@
 * Math
 * List
 
-[Check function here](https://github.com/BiznesBear/UghLang/tree/main/UghLang/Modules)
+[Check functions here](https://github.com/BiznesBear/UghLang/tree/main/UghLang/Modules)
 
 # Creating own module
 You need to create new C# library project and add UghLang.dll to dependencies.
