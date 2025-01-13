@@ -24,7 +24,7 @@ public static class CustomModule
     public static void MyFun() => Console.WriteLine("Hello, world!");
 }
 ```
-## Implementing in script
+## Implementing custom module in the script
 ```ugh
 module "CustomModule" as custom from "pathToYourDll";
 MyFun();
