@@ -108,7 +108,7 @@ foreach item, myArray {
 Remember that every name in UghLang is variable. There's no exception for functions.
 ```ugh
 fun Hello(){
-	return "Hello"
+	return "Hello";
 }
 
 Hello();
