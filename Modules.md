@@ -1,4 +1,4 @@
-# Modules
+# Modules from standard library
 * Array
 * Convert
 * File
@@ -12,8 +12,9 @@
 [Check functions here](https://github.com/BiznesBear/UghLang/tree/main/UghLang/Modules)
 
 # Creating own module
+## With attribute
 You need to create new C# library project and add UghLang.dll to dependencies.
-Example of custom module. Remember to always mark class as static.
+ Remember to always mark class as static. Example of custom module:
 ```cs
 using UghLang.Modules;
 
@@ -24,12 +25,30 @@ public static class CustomModule
     public static void MyFun() => Console.WriteLine("Hello, world!");
 }
 ```
-## Implementing custom module in the script
+### Implementing custom module in the script
 ```ugh
 assembly "path/to/your/dll" as A_CUSTOM;
 module "Custom" as custom from A_CUSTOM;
 
-MyFun();
-print MyConst;
+custom.MyFun();
+print custom.MyConst;
 ```
+## Without attribute
+You need to create new C# library project.
+Remember to always mark class as static. Example of custom module:
+```cs
+namespace MyNamespace;
+public static class CustomModule 
+{
+    public const int MyConst = 10;
+    public static void MyFun() => Console.WriteLine("Hello, world!");
+}
+```
+### Implementing custom module in the script
+```ugh
+assembly "path/to/your/dll" as A_CUSTOM;
+unsealed module "Custom" as custom from A_CUSTOM;
 
+custom.MyFun();
+print custom.MyConst;
+```
