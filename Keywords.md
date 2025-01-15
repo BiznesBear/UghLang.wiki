@@ -20,7 +20,7 @@
 - as
 - from
 - const
-
+- unsealed
 ### Declaring variables
 ```ugh
 myVar = 5;
@@ -153,13 +153,19 @@ MYNUM += 900; # This operation is readonly #
 > Modules are experimental future.
 
 ```ugh
+# Modules from std #
 module "File" as f;
 myVar = f.Read("myFile.txt");
 print myVar;
 
 # Importing custom modules #
 assembly "path/to/your/dll" as A_CUSTOM;
-module "CustomModule" as custom from A_CUSTOM;
+module "Custom" as custom from A_CUSTOM;
+custom.Foo();
+
+# Unsealed modules # 
+assembly "path/to/your/dll" as A_CUSTOM;
+unsealed module "CustomModule" as custom from A_CUSTOM; # Unsealed disables rule which forces you to create class with Module attribute # 
 custom.Foo();
 ```
 
