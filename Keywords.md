@@ -158,7 +158,8 @@ myVar = f.Read("myFile.txt");
 print myVar;
 
 # Importing custom modules #
-module "CustomModule" as custom from "path/to/your/dll";
+assembly "path/to/your/dll" as A_CUSTOM;
+module "CustomModule" as custom from A_CUSTOM;
 custom.Foo();
 ```
 
