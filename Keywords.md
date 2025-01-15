@@ -96,9 +96,8 @@ while(myVar < 10) {
 
 ### Foreach and arrays
 ```ugh
-
-myArray = [ "foo", "somthing", "trash" ];
-myArray = { "foo", "somthing", "trash" }; # You can also use braces #
+myArray = [3]; # Creating empty array with 3 buffer size #
+myArray = { "foo", "somthing", "trash" }; # Quick array initialization #
 
 foreach item, myArray {
     print item;
