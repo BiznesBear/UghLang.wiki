@@ -124,7 +124,7 @@ print(Hello() + " world!");
 
 ### Insert
 ```ugh
-insert "std"; # You can put any name of ugh file here (or directory which contains source.ugh) #
+insert "std"; # You can put any name of ugh file here (or directory which contains master.ugh) #
 Helloworld();
 ```
 
