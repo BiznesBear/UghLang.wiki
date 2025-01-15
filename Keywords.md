@@ -16,6 +16,7 @@
 - insert
 - local
 - module 
+- assembly
 - as
 - from
 - const
