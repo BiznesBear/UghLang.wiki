@@ -20,7 +20,7 @@
 - as
 - from
 - const
-- unsealed
+- unsigned 
 ### Declaring variables
 ```ugh
 myVar = 5;
@@ -163,9 +163,9 @@ assembly "path/to/your/dll" as A_CUSTOM;
 module "Custom" as custom from A_CUSTOM;
 custom.Foo();
 
-# Unsealed modules # 
+# Unsigned modules # 
 assembly "path/to/your/dll" as A_CUSTOM;
-unsealed module "CustomModule" as custom from A_CUSTOM; # Unsealed disables rule which forces you to create class with Module attribute # 
+unsigned module "CustomModule" as custom from A_CUSTOM; # Unsealed disables rule which forces you to create class with Module attribute # 
 custom.Foo();
 ```
 
