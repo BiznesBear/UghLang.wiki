@@ -26,7 +26,7 @@ public static class CustomModule
 ### Implementing custom module in the script
 ```ugh
 assembly "path/to/your/dll" as A_CUSTOM;
-unsealed module "Custom" as custom from A_CUSTOM;
+usigned module "Custom" as custom from A_CUSTOM;
 
 custom.MyFun();
 print custom.MyConst;
