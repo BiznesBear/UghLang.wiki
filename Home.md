@@ -1,7 +1,7 @@
 > [!NOTE]
 > This wiki is under construction. Some of pages can have missing content.
 
-Welcome to the UghLang wiki! Ugh is interpreted language created fully in C# for educational purpose. This wiki is updated before update, so it is not the best source to learn this language.
+Welcome to the UghLang wiki! Ugh is interpreted language created fully in C# for educational purpose. 
 Wiki created for version 0.1dev
 
 # Running script
