@@ -30,7 +30,7 @@ print("myVar equals " + myVar);
 
 ### Releasing resources
 ```ugh
-# TIP: You can replace name with "all" to release all names. #
+# TIP: You can replace name with null to release all names. #
 myVar = 5;
 free myVar;
 ```
@@ -54,13 +54,13 @@ print (2pi * 2pi); # Result: 39,47842 #
 ### If and else and elif
 ```ugh
 if(5 > 3){
-	print "5 is higher than 3";
+    print "5 is higher than 3";
 }
 elif(5 == 3){
-	print "5 equals 3";
+    print "5 equals 3";
 }
 else {
-	print "5 is lower than 3";
+    print "5 is lower than 3";
 }
 ```
 
@@ -70,17 +70,17 @@ Repeats somthing X times and always changes i variable by 1 or -1.
 ```ugh
 # Basic repeat #
 repeat 0, 10 { # This will repeat 10 times #
-	print "Hello";
+    print "Hello";
 }
 
 # Counts from 0 to 10 #
 repeat 0, 10, i {
-	print i;
+    print i;
 }
 
 # Reversed repeat. Counts from 10 to 0 #
 repeat 10, 0, i {
-	print i;
+    print i;
 }
 
 
@@ -90,8 +90,8 @@ repeat 10, 0, i {
 ```ugh
 myVar = 0;
 while(myVar < 10) {
-	myVar + 1;
-	print myVar;
+    myVar + 1;
+    print myVar;
 }
 ```
 
@@ -109,7 +109,7 @@ foreach item, myArray {
 Remember that every name in UghLang is variable. There's no exception for functions.
 ```ugh
 fun Hello(){
-	return "Hello";
+    return "Hello";
 }
 
 Hello();
@@ -132,14 +132,14 @@ Helloworld();
 ### Local
 ```ugh
 local fun Foo(){ # Nodes marked as local won't load when inserted from other file # 
-	print "Hello, world!";
+    print "Hello, world!";
 } 
 
 local { # Example of nested local #
 
-	repeat 100 {
-		print "Hello, world!";
-	}
+    repeat 100 {
+        print "Hello, world!";
+    }
 }
 ```
 
@@ -188,7 +188,7 @@ myList = list.New({"foo", "trash"});
 list.Add(myList, "orzech");
 
 foreach item, myList {
-	print item;
+    print item;
 }
 print list.Count(myList);
 ```
