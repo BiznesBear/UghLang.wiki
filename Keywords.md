@@ -183,7 +183,7 @@ print(Convert.Int(myVar) + 5);
 ```ugh
 module "List" as list;
 
-myList = list.New(["foo", "trash"]);
+myList = list.New({"foo", "trash"});
 
 list.Add(myList, "orzech");
 
