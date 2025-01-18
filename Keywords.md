@@ -22,6 +22,7 @@
 - const
 - unsigned 
 - null
+
 ### Declaring variables
 ```ugh
 myVar = 5;
@@ -82,8 +83,6 @@ repeat 0, 10, i {
 repeat 10, 0, i {
     print i;
 }
-
-
 ```
 
 ### While

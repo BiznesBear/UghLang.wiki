@@ -8,8 +8,9 @@
 * Time
 * Math
 * List
+* Process
 
-[Check functions here](https://github.com/BiznesBear/UghLang/tree/main/UghLang/Modules)
+[Check refrence here](https://github.com/BiznesBear/UghLang/tree/main/UghLang/Modules)
 
 # Creating own module
 ## Without attribute

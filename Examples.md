@@ -13,7 +13,8 @@ repeat 0, n {
     b = c;   
 }
 ```
-# Basic calculator
+
+# Using module
 ```ugh
 module "String";
 
