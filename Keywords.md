@@ -21,6 +21,7 @@
 - from
 - const
 - unsigned 
+- null
 ### Declaring variables
 ```ugh
 myVar = 5;
@@ -149,14 +150,11 @@ MYNUM += 900; # This operation is readonly #
 ```
 
 ### Modules and As keyword
-> [!NOTE]
-> Modules are experimental future.
-
 ```ugh
 # Modules from std #
 module "File" as f;
-myVar = f.Read("myFile.txt");
-print myVar;
+myFile = f.Read("myFile.txt");
+print myFile;
 
 # Importing custom modules #
 assembly "path/to/your/dll" as A_CUSTOM;
@@ -167,6 +165,11 @@ custom.Foo();
 assembly "path/to/your/dll" as A_CUSTOM;
 unsigned module "CustomModule" as custom from A_CUSTOM; # Unsealed disables rule which forces you to create class with Module attribute # 
 custom.Foo();
+
+# Removing prefix #
+module "File" as null;
+myFile = Read("myFile.txt");
+print myFile;
 ```
 
 ### Converting types
