@@ -17,15 +17,4 @@ ughlang master.ugh
 - `--noload` (prevents AST from being loaded and executed)
 
 ## How brackets work in UghLang
-Brackets creates new expression which returns value (0 by defalut). The way how ugh parses expressions may change in the future.
-
-Don't do:
-```ugh
-print "Hello " + "world!"; # This won't work, because print keyword prints one single value, not a list of them #
-```
-
-Do:
-```ugh
-print("Hello " + "world!"); # Ugh parses calculations only in brackets # 
-```
-
+Brackets creates new expression which returns value (null by defalut). The way how ugh parses expressions may change in the future. 

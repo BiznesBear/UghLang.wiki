@@ -23,16 +23,16 @@
 - unsigned 
 - null
 
-### Declaring variables
+### Print and input
 ```ugh
-myVar = 5;
-print("myVar equals " + myVar);
+print "Hello, world!";
+input "Enter your name: "; 
 ```
 
-### Releasing resources
+### Declaring variable and releasing resources 
 ```ugh
-# TIP: You can replace name with null to release all names. #
 myVar = 5;
+print "myVar equals " + myVar;
 free myVar;
 ```
 
@@ -43,13 +43,12 @@ myVar + 5; myVar += 5;# Add #
 myVar - 5; myVar -= 5;# Subtract #
 myVar * 5; myVar *= 5;# Multiply #
 myVar / 5; myVar /= 5;# Divide #
+myVar % 5; myVar %= 5;# Rest of divide #
 myVar ** 2; # Power #
 myVar // 2; # Square root #
 
-# PI example #
-pi = π; # PI number is aviable also in std as `PI` #
-# Remember to put any operator between these names. Comma will also works as well. #
-print (2pi * 2pi); # Result: 39,47842 #
+# PI number #
+pi = π; # PI number is aviable also in std or Math module as `PI` #
 ```
 
 ### If and else and elif
@@ -70,7 +69,7 @@ Repeats somthing X times and always changes i variable by 1 or -1.
 
 ```ugh
 # Basic repeat #
-repeat 0, 10 { # This will repeat 10 times #
+repeat 0, 10 { # This loop will repeat 10 times #
     print "Hello";
 }
 
@@ -122,14 +121,11 @@ print(myVar + " world!");
 print(Hello() + " world!");
 ```
 
-### Insert
+### Insert and local
 ```ugh
 insert "std"; # You can put any name of ugh file here (or directory which contains master.ugh) #
 Helloworld();
-```
 
-### Local
-```ugh
 local fun Foo(){ # Nodes marked as local won't load when inserted from other file # 
     print "Hello, world!";
 } 
@@ -140,6 +136,11 @@ local { # Example of nested local #
         print "Hello, world!";
     }
 }
+
+unsigned local { # Loads only when file is inserted #
+    print "Hello, world!";
+}
+
 ```
 
 ### Constants
