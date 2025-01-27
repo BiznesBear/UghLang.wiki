@@ -119,6 +119,12 @@ print(myVar + " world!");
 
 # The fastest way to do all above #
 print(Hello() + " world!");
+
+# This somehow works #
+module Random as r;
+
+print r.RandInt: 0, 10;
+print r.RandInt: 0, 10;
 ```
 
 ### Insert and local
@@ -152,36 +158,36 @@ MYNUM += 900; # This operation is readonly #
 ### Modules and As keyword
 ```ugh
 # Modules from std #
-module "File" as f;
+module File as f;
 myFile = f.Read("myFile.txt");
 print myFile;
 
 # Importing custom modules #
 assembly "path/to/your/dll" as A_CUSTOM;
-module "Custom" as custom from A_CUSTOM;
+module Custom as custom from A_CUSTOM;
 custom.Foo();
 
 # Unsigned modules # 
 assembly "path/to/your/dll" as A_CUSTOM;
-unsigned module "CustomModule" as custom from A_CUSTOM; # Unsealed disables rule which forces you to create class with Module attribute # 
+unsigned module CustomModule as custom from A_CUSTOM; # Unsealed disables rule which forces you to create class with Module attribute # 
 custom.Foo();
 
 # Removing prefix #
-module "File" as null;
+module File as null;
 myFile = Read("myFile.txt");
 print myFile;
 ```
 
 ### Converting types
 ```ugh
-module "Convert";
+module Convert;
 myVar = "10";
 print(Convert.Int(myVar) + 5);
 ```
 
 ### Lists
 ```ugh
-module "List" as list;
+module List as list;
 
 myList = list.New({"foo", "trash"});
 

@@ -14,7 +14,7 @@
 
 # Creating own module
 ## Without attribute
-You need to create new C# library project.
+Create new C# library project.
 Remember to always mark class as static. Example of custom module:
 ```cs
 namespace MyNamespace;
@@ -27,12 +27,13 @@ public static class CustomModule
 ### Implementing custom module in the script
 ```ugh
 assembly "path/to/your/dll" as A_CUSTOM;
-unsigned module "Custom" as custom from A_CUSTOM;
+unsigned module Custom as custom from A_CUSTOM;
 
 custom.MyFun();
 print custom.MyConst;
 ```
-## With attribute (old way)
+
+## With attribute (please don't do it)
 ```cs
 using UghLang.Modules;
 
@@ -46,7 +47,7 @@ public static class CustomModule
 ### Implementing custom module in the script
 ```ugh
 assembly "path/to/your/dll" as A_CUSTOM;
-module "Custom" as custom from A_CUSTOM;
+module Custom as custom from A_CUSTOM;
 
 custom.MyFun();
 print custom.MyConst;
