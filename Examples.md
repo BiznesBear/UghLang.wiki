@@ -22,7 +22,7 @@ foreach item, Fib(10){
     print item;
 }
 ```
-### Converting types
+# Converting types
 ```ugh
 module Convert;
 myVar = "10";
