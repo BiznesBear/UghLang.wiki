@@ -22,12 +22,23 @@ foreach item, Fib(10){
     print item;
 }
 ```
-
-# Using module
+### Converting types
 ```ugh
-module String;
+module Convert;
+myVar = "10";
+print(Convert.Int(myVar) + 5);
+```
 
-while true {
-	print String.Calc(input); # Calculate input #
+# Lists
+```ugh
+module List as list;
+
+myList = list.New({"foo", "trash"});
+
+list.Add(myList, "orzech");
+
+foreach item, myList {
+    print item;
 }
+print list.Count(myList);
 ```
