@@ -10,7 +10,6 @@
 - if
 - else
 - elif
-- not
 - repeat
 - while
 - foreach
@@ -20,8 +19,6 @@
 - module 
 - as
 - from
-- const
-- unsigned
 - null
 - def
 
@@ -53,7 +50,7 @@ myVar // 2; # Square root #
 pi = π; # PI number is aviable also in Math module as `PI` #
 ```
 
-### If, else, elif, not
+### If, else, elif, !
 ```ugh
 if(5 > 3){
     print "5 is higher than 3";
@@ -61,7 +58,7 @@ if(5 > 3){
 elif(5 == 3){
     print "5 equals 3";
 }
-elif(not(5 != 3)){
+elif !(5 == 3){
     print "5 is 3";
 }   
 else {
@@ -109,7 +106,7 @@ foreach item, myArray {
 ```
 
 ### Fun, return
-Remember that every name in UghLang is variable. There's no exception for functions.
+Functions in Ugh are variables.
 ```ugh
 fun Hello(){
     return "Hello";
@@ -143,22 +140,10 @@ local fun Foo(){ # Nodes marked as local won't load when inserted from other fil
 } 
 
 local { # Example of nested local #
-
     repeat 100 {
         print "Hello, world!";
     }
 }
-
-unsigned local { # Loads only when file is inserted #
-    print "Hello, world!";
-}
-
-```
-
-### Constants
-```ugh
-const MYNUM = 100;
-MYNUM += 900; # This operation is readonly #
 ```
 
 ### Module, assembly, as, from
@@ -173,21 +158,22 @@ assembly "path/to/your/dll" as A_CUSTOM;
 module Custom as custom from A_CUSTOM;
 custom.Foo();
 
-# Unsigned modules # 
-assembly "path/to/your/dll" as A_CUSTOM;
-unsigned module CustomModule as custom from A_CUSTOM; # Unsealed disables rule which forces you to create class with Module attribute # 
-custom.Foo();
 
 # Removing prefix #
 module File as null;
 myFile = Read("myFile.txt");
 print myFile;
 ```
-### Def and preprocessor ($)
+
+### Def (constants) and $ (preprocessor)
 ```ugh
-$def MYFILE; # Defines new name. $ executes instruction on load #
-if not(def(MYFILE)) { # Checks if MYFILE is not defined #
-	print "HELLO"; 
+$def MyDef; # Defines new const. $ executes instruction on load #
+$def MyDef(10); # Defines new cosnt with value #
+if !(def(MyDef)) { 
+	print "MyDef is not defined"; 
+}
+else {
+    print "MyDef is defined";
 }
 ```
 

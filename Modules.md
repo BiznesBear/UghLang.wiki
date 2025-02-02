@@ -18,27 +18,7 @@ Create new C# library project.
 Remember to always mark class as static. Example of custom module:
 ```cs
 namespace MyNamespace;
-public static class CustomModule 
-{
-    public const int MyConst = 10;
-    public static void MyFun() => Console.WriteLine("Hello, world!");
-}
-```
-### Implementing custom module in the script
-```ugh
-assembly "path/to/your/dll" as A_CUSTOM;
-unsigned module Custom as custom from A_CUSTOM;
-
-custom.MyFun();
-print custom.MyConst;
-```
-
-## With attribute (please don't do it)
-```cs
-using UghLang.Modules;
-
-[Module("Custom")]
-public static class CustomModule 
+public static class Custom 
 {
     public const int MyConst = 10;
     public static void MyFun() => Console.WriteLine("Hello, world!");
@@ -52,4 +32,3 @@ module Custom as custom from A_CUSTOM;
 custom.MyFun();
 print custom.MyConst;
 ```
-
