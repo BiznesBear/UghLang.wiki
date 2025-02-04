@@ -18,3 +18,6 @@ ughlang master.ugh
 
 ## How things work in UghLang
 - **Brackets** creates new expression which returns value (null by defalut). The way how ugh parses expressions may change in the future. For example this will print 5 instead of 10: ```print 5+5;```. Right way: ```print(5+5);```
+
+# UGH
+![clown](https://github.com/user-attachments/assets/f947d574-a809-4061-90b9-41b27077a6c1)
