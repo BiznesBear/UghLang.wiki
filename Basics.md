@@ -106,27 +106,18 @@ foreach item, myArray {
 ```
 
 ### Fun, return
-Functions in Ugh are variables.
 ```ugh
-fun Hello(){
-    return "Hello";
+# Declaring function #
+fun MyFun(a, b) => return (a + b);
+
+fun Main(){
+	print MyFun (5, 6);
+	print MyFun: 3, 120985;
 }
+Main();
 
-Hello();
-print(Hello + " world!"); # Get value from last hello execution #
-
-
-myVar = Hello();
-print(myVar + " world!");
-
-# The fastest way to do all above #
-print(Hello() + " world!");
-
-# This somehow works #
-module Random as r;
-
-print r.RandInt: 0, 10;
-print r.RandInt: 0, 10;
+# Function is also variable #
+print MyFun;
 ```
 
 ### Insert and local
