@@ -24,14 +24,14 @@ foreach item, Fib(10){
 ```
 # Converting types
 ```ugh
-module Convert;
+insert Types;
 myVar = "10";
-print(Convert.Int(myVar) + 5);
+print(Types.Int(myVar) + 5);
 ```
 
 # Lists
 ```ugh
-module List as list;
+insert List as list;
 
 myList = list.New({"foo", "trash"});
 

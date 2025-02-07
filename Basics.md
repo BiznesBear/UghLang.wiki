@@ -16,7 +16,6 @@
 - insert
 - local
 - assembly
-- module 
 - as
 - from
 - null
@@ -140,18 +139,18 @@ local { # Example of nested local #
 ### Module, assembly, as, from
 ```ugh
 # Modules from std #
-module File as f;
+insert File as f;
 myFile = f.Read("myFile.txt");
 print myFile;
 
 # Importing custom modules #
 assembly "path/to/your/dll" as A_CUSTOM;
-module Custom as custom from A_CUSTOM;
+insert Custom as custom from A_CUSTOM;
 custom.Foo();
 
 
 # Removing prefix #
-module File as null;
+insert File as null;
 myFile = Read("myFile.txt");
 print myFile;
 ```

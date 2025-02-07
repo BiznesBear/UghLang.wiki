@@ -27,7 +27,7 @@ public static class Custom
 ### Implementing custom module in the script
 ```ugh
 assembly "path/to/your/dll" as A_CUSTOM;
-module Custom as custom from A_CUSTOM;
+insert Custom as custom from A_CUSTOM;
 
 custom.MyFun();
 print custom.MyConst;
