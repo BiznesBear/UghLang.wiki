@@ -1,6 +1,3 @@
-> [!NOTE]
-> This wiki is under construction. Some of pages may have missing content.
-
 Welcome to the UghLang wiki! Ugh is interpreted language created fully in C# for educational purpose. 
 Wiki version: 0.1dev
 
@@ -14,15 +11,17 @@ ughlang master.ugh
 - `--version` (prints version)
 - `--info` or `--help` (displays info about the language)
 - `--nowarns` (disables warnings)
-- `--noload` (prevents AST from being loaded and executed)
+- `--onlyload` (prevents AST from being executed)
 
 ## How things work in UghLang
-- **Brackets** creates new expression which returns value (null by defalut). The way how ugh parses expressions may change in the future. For example this will print 5 instead of 10: ```print 5+5;```. Right way: ```print(5+5);```
-- **:** works similar as **()**. Example: 
+- **Brackets** creates new expression which returns value (null by defalut). The way how ugh parses expressions may change in the future. For example this will print 5 instead of 10: ```print 5+5;```. Right way: ```print(5+5);```. But in new version print parses expression automaticlly so both options will work as well. But this still won't work: ```MyFun(5+5, 10+10); ```. Version for now ```MyFun:(5+5), (10+10); ``` 
+    
+- **Colon** works similar as **brackets**. Example: 
 ```ugh 
-fun Five() => return 5;
-def CONST: Five();
-print CONST;
+fun Num(num) => return num;
+def CONST: Num(5);
+print CONST; # Will print 5 #
+print Num: 10; # Will print 10 #
 ```
 
 # UGH

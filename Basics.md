@@ -1,4 +1,4 @@
-### Keywords list
+### 📄 Keywords list
 - print
 - input
 - free
@@ -20,6 +20,7 @@
 - from
 - null
 - def
+- object
 
 ### Print and input
 ```ugh
@@ -120,7 +121,6 @@ print MyFun;
 ```
 
 ### Insert and local
-IMPORTANT: Local is the only keyword that executes on load by defalut.
 ```ugh
 insert "std"; # You can put any name of ugh file here (or directory which contains master.ugh) #
 Helloworld();
@@ -136,7 +136,7 @@ local { # Example of nested local #
 }
 ```
 
-### Module, assembly, as, from
+### Inserting module, assembly, as, from
 ```ugh
 # Modules from std #
 insert File as f;
@@ -158,13 +158,24 @@ print myFile;
 ### Def (constants) and $ (preprocessor)
 ```ugh
 $def MyDef; # Defines new const. $ executes instruction on load #
-$def MyDef(10); # Defines new cosnt with value #
+$def MyDef(10); # Defines new constant with value #
 if !(def(MyDef)) { 
 	print "MyDef is not defined"; 
 }
 else {
     print "MyDef is defined";
 }
+```
+
+### Objects
+```ugh
+myObj = object {
+    name : "Charlie";
+    age : 2137;
+};
+
+print myObj :: name;
+print myObj :: age;
 ```
 
 
