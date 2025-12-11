@@ -176,6 +176,14 @@ myObj = object {
 
 print name :: myObj;
 print age :: myObj;
+
+myObj = object {
+	foo: object { 
+		goo: 190; 
+	};
+};
+
+print goo::foo::myObj;
 ```
 
 
