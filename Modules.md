@@ -1,4 +1,4 @@
-# Modules from standard library
+# Modules included in standard library
 * Array
 * Convert
 * File
@@ -13,7 +13,6 @@
 [Check refrence here](https://github.com/BiznesBear/UghLang/tree/main/UghLang/Modules)
 
 # Creating own module
-## Without attribute
 Create new C# library project.
 Remember to always mark class as static. Example of custom module:
 ```cs
@@ -24,7 +23,7 @@ public static class Custom
     public static void MyFun() => Console.WriteLine("Hello, world!");
 }
 ```
-### Implementing custom module in the script
+# Implementing custom module in the script
 ```ugh
 assembly "path/to/your/dll" as A_CUSTOM;
 insert Custom as custom from A_CUSTOM;
