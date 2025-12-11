@@ -15,7 +15,7 @@ Welcome to Ugh!
 - --nowarns [Disables runtime warnings] 
 - --noexe [Prevents program from being executed, but not loaded]
 
-## How things work in UghLang
+# How things work in UghLang
 IDK, but functions are variables, like every other name you declare/define. Nodes are executed from top to root (whatever it means). Every node is first loaded then executed. This language is somehow fast enough to run game with moving square in 60fps (noice). Oh, almost forgot: source code is `****` spagettii... yea, spagetti...
 
 
