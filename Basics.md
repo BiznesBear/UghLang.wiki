@@ -130,7 +130,7 @@ local fun Foo(){ # Nodes marked as local won't load when inserted from other fil
 } 
 
 local { # Example of nested local #
-    repeat 100 {
+    repeat 0, 100 {
         print "Hello, world!";
     }
 }
@@ -174,8 +174,8 @@ myObj = object {
     age : 2137;
 };
 
-print myObj :: name;
-print myObj :: age;
+print name :: myObj;
+print age :: myObj;
 ```
 
 
