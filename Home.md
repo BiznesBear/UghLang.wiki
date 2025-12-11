@@ -7,7 +7,7 @@ Wiki version: i hope not obsolete.
 ughlang master.ugh
 ```
 
-### Console arguments
+# Arguments
 Welcome to Ugh!
 - --debug [Prints created AST Tree] - 
 --version [Prints UghLang version] 
@@ -16,7 +16,7 @@ Welcome to Ugh!
 - --noexe [Prevents program from being executed, but not loaded]
 
 ## How things work in UghLang
-IDK
-   
-# UGH
+IDK, but functions are variables, like every other name you declare/define. Nodes are executed from top to root (whatever it means). Every node is first loaded then executed. This language is somehow fast enough to run game with moving square in 60fps (noice). Oh, almost forgot: source code is `****` spagettii... yea, spagetti...
+
+
 ![clown](https://github.com/user-attachments/assets/f947d574-a809-4061-90b9-41b27077a6c1)
