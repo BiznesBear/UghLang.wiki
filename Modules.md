@@ -23,7 +23,7 @@ public static class Custom
     public static void MyFun() => Console.WriteLine("Hello, world!");
 }
 ```
-# Implementing custom module in the script
+# Implementing custom module 
 ```ugh
 assembly "path/to/your/dll" as A_CUSTOM;
 insert Custom as custom from A_CUSTOM;
